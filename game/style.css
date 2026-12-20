@@ -1,0 +1,6 @@
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#160d1d;overflow:hidden}
+body{display:grid;place-items:center;font-family:Georgia,'Times New Roman',serif}
+#stage{position:relative;width:min(100vw,177.78vh);aspect-ratio:16/9;box-shadow:0 0 90px #000c}
+canvas{display:block;width:100%;height:100%;cursor:crosshair}
+#vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 46%,transparent 58%,rgba(20,6,24,.42) 100%)}
